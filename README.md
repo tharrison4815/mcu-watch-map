@@ -6,7 +6,7 @@ character's path through the films and series. Not affiliated with Marvel Studio
 
 **Use it at https://safetowatch.pages.dev/**
 
-It covers Phases 1 to 6 up to VisionQuest (autumn 2026): 38 films, 22 Disney+ series (one entry
+It covers Phases 1 to 6 up to Avengers: Doomsday (December 2026): 39 films, 22 Disney+ series (one entry
 per season), 3 specials and the I Am Groot shorts. Announced titles that aren't out yet appear as
 greyed-out "Coming" boxes with no details. Your progress is saved in your browser only.
 

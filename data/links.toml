@@ -873,3 +873,92 @@ from = "tws"
 to = "eg"
 strength = "minor"
 note = "Endgame has a few nods to The Winter Soldier."
+
+[[link]]
+from = "eg"
+to = "doom"
+strength = "essential"
+note = "The Avengers' story carries on from Endgame, so watch that first."
+
+[[link]]
+from = "loki2"
+to = "doom"
+strength = "essential"
+note = "Where Loki's second season ends up matters a great deal here."
+
+[[link]]
+from = "f4"
+to = "doom"
+strength = "essential"
+note = """
+Introduces the Fantastic Four and their world, which are at the centre of this film."""
+
+[[link]]
+from = "tb"
+to = "doom"
+strength = "essential"
+note = """
+Yelena, Bucky and others carry on from Thunderbolts*, and its post-credits scene leads \
+towards this film."""
+
+[[link]]
+from = "bnw"
+to = "doom"
+strength = "helpful"
+note = "Sam Wilson and Joaquin Torres carry on from Brave New World."
+
+[[link]]
+from = "wf"
+to = "doom"
+strength = "helpful"
+note = "Wakanda and Namor's undersea kingdom both play a part."
+
+[[link]]
+from = "shang"
+to = "doom"
+strength = "helpful"
+note = "Shang-Chi joins in, for the first time since his own film."
+
+[[link]]
+from = "lt"
+to = "doom"
+strength = "helpful"
+note = "Thor's most recent solo film before this one."
+
+[[link]]
+from = "qm"
+to = "doom"
+strength = "helpful"
+note = "Scott and Cassie Lang's most recent film before this one."
+
+[[link]]
+from = "mom"
+to = "doom"
+strength = "helpful"
+note = "Explains some of the multiverse rules this film relies on."
+
+[[link]]
+from = "dw"
+to = "doom"
+strength = "helpful"
+note = """
+Another look at what happens when a whole universe is in danger, which matters a lot here."""
+
+[[link]]
+from = "vq"
+to = "doom"
+strength = "helpful"
+only = "post-credits"
+note = "A credits scene in VisionQuest leads towards this film."
+
+[[link]]
+from = "marvels"
+to = "doom"
+strength = "minor"
+note = "Kamala Khan takes part."
+
+[[link]]
+from = "hk"
+to = "doom"
+strength = "minor"
+note = "Kate Bishop, introduced in Hawkeye, takes part."

@@ -118,9 +118,8 @@ row = "Black Widow"
 story_order = 135
 story_year = "2016"
 synopsis = """
-On the run and alone, Natasha Romanoff is pulled back towards the family she left behind and \
-the Red Room programme that trained her, when a conspiracy from her years as a spy catches \
-up with her."""
+Natasha Romanoff is pulled back towards the family she left behind and the Red Room \
+programme that trained her, when a conspiracy from her years as a spy catches up with her."""
 cast = [
   { name = "Natasha Romanoff", role = "Lead", hero = "Black Widow" },
   { name = "Yelena Belova", role = "Main" },
@@ -259,8 +258,8 @@ row = "Spider-Man"
 story_order = 216
 story_year = "2024"
 synopsis = """
-When his secret identity becomes public, Peter Parker turns to Doctor Strange for a magical \
-fix, and the botched spell starts pulling in visitors from other universes."""
+Peter Parker asks Doctor Strange for a magical fix to a problem in his own life, and the \
+botched spell starts pulling in visitors from other universes."""
 cast = [
   { name = "Peter Parker", role = "Lead", hero = "Spider-Man" },
   { name = "Michelle Jones", role = "Main" },
@@ -382,8 +381,8 @@ story_order = 226
 story_year = "2025"
 synopsis = """
 Thor is trying to find himself again when Gorr the God Butcher starts murdering gods, so he \
-gathers Valkyrie and Korg and runs into his former love Jane Foster, now carrying a rebuilt \
-Mjolnir."""
+gathers Valkyrie and Korg and runs into his former love Jane Foster, whose life has changed \
+a great deal."""
 cast = [
   { name = "Thor", role = "Lead" },
   { name = "Jane Foster", role = "Main", hero = "Mighty Thor" },

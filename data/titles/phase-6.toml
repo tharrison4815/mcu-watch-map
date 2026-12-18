@@ -263,9 +263,70 @@ id = "doom"
 title = "Avengers: Doomsday"
 map_lines = ["Avengers:", "Doomsday"]
 type = "film"
-upcoming = true
 released = 2026-12-18
+runtime = 150
 row = "Avengers"
+story_order = 280
+story_year = "2029"
+synopsis = """
+Universes are colliding and wiping each other out. With only a few left, heroes from the \
+Avengers' world, the Fantastic Four's and the X-Men's have to find a way to save them, and \
+the brilliant Victor von Doom may hold the answer."""
+cast = [
+  { name = "Victor von Doom", role = "Lead", hero = "Doctor Doom" },
+  { name = "Steve Rogers", role = "Lead", twist = true },
+  { name = "Thor", role = "Lead" },
+  { name = "Reed Richards", role = "Main", hero = "Mister Fantastic" },
+  { name = "Sue Storm", role = "Main", hero = "Invisible Woman" },
+  { name = "Ben Grimm", role = "Main", hero = "The Thing" },
+  { name = "Johnny Storm", role = "Main", hero = "Human Torch" },
+  { name = "Sam Wilson", role = "Main", hero = "Captain America" },
+  { name = "Scott Lang", role = "Main", hero = "Ant-Man" },
+  { name = "Yelena Belova", role = "Main" },
+  { name = "Bucky Barnes", role = "Main" },
+  { name = "Bob Reynolds", role = "Main", hero = "Sentry" },
+  { name = "Shang-Chi", role = "Main" },
+  { name = "Namor", role = "Main" },
+  { name = "Shuri", role = "Main" },
+  { name = "Scott Summers", role = "Main", hero = "Cyclops" },
+  { name = "Charles Xavier", role = "Main", hero = "Professor X" },
+  { name = "Erik Lehnsherr", role = "Main", hero = "Magneto" },
+  { name = "Remy LeBeau", role = "Main", hero = "Gambit" },
+  { name = "Hank McCoy, Earth-10005", role = "Supporting", hero = "Beast" },
+  { name = "Kurt Wagner", role = "Supporting", hero = "Nightcrawler" },
+  { name = "Raven Darkholme", role = "Supporting", hero = "Mystique" },
+  { name = "John Walker", role = "Supporting" },
+  { name = "Alexei Shostakov", role = "Supporting", hero = "Red Guardian" },
+  { name = "Ava Starr", role = "Supporting", hero = "Ghost" },
+  { name = "Joaquin Torres", role = "Supporting", hero = "Falcon" },
+  { name = "M'Baku", role = "Supporting" },
+  { name = "Namora", role = "Supporting" },
+  { name = "Attuma", role = "Supporting" },
+  { name = "Loki", role = "Supporting" },
+  { name = "Mobius M. Mobius", role = "Supporting" },
+  { name = "Cassie Lang", role = "Supporting" },
+  { name = "Kate Bishop", role = "Supporting" },
+  { name = "Kamala Khan", role = "Supporting", hero = "Ms. Marvel" },
+  { name = "Love", role = "Supporting" },
+  { name = "Franklin Richards", role = "Supporting" },
+  { name = "H.E.R.B.I.E.", role = "Supporting" },
+  { name = "Congressman Gary", role = "Supporting" },
+  { name = "Peggy Carter", role = "Supporting", twist = true },
+  { name = "James Rogers", role = "Supporting", twist = true },
+  { name = "Valeria von Doom", role = "Supporting", twist = true },
+  { name = "Logan", role = "Supporting", hero = "Wolverine", twist = true },
+  { name = "Wade Wilson", role = "Supporting", hero = "Deadpool", twist = true },
+  { name = "Peter Parker, another universe", role = "Supporting", hero = "Spider-Man", twist = true },
+  { name = "Odin", role = "Cameo", twist = true },
+  { name = "Wanda Maximoff", role = "Cameo", hero = "Scarlet Witch", twist = true },
+  { name = "Bruce Banner", role = "Cameo", hero = "Hulk", twist = true },
+  { name = "Stephen Strange", role = "Cameo", hero = "Doctor Strange", twist = true },
+  { name = "Wong", role = "Cameo", twist = true },
+  { name = "Carol Danvers", role = "Cameo", hero = "Captain Marvel", twist = true },
+  { name = "Monica Rambeau", role = "Cameo", twist = true },
+  { name = "Peter Parker", role = "Cameo", hero = "Spider-Man", twist = true },
+  { name = "Tony Stark, another universe", role = "Cameo", twist = true },
+]
 
 [[title]]
 id = "yfnsm2"

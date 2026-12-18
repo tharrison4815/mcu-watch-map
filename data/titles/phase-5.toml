@@ -419,6 +419,7 @@ cast = [
   { name = "Antonia Dreykov", role = "Supporting" },
   { name = "Melina Vostokoff", role = "Supporting" },
   { name = "Mel", role = "Supporting" },
+  { name = "Congressman Gary", role = "Supporting" },
 ]
 
 [[title]]

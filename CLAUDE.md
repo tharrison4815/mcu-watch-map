@@ -7,12 +7,12 @@ localStorage under the key `mcu-watch-map-v1`. The README covers user-facing beh
 CONTRIBUTING.md is the guide for outside contributors (keep its spoiler rules in step with the
 ones below), and this file records the rules and decisions behind it all.
 
-Status (24 Nov 2026): Phases 1 to 6 done up to VisionQuest: 38 films, 22 series, 3 specials and the
-2 seasons of I Am Groot shorts, plus 5 upcoming Phase 6 titles (Avengers: Doomsday, Your Friendly
-Neighborhood Spider-Man S2, Daredevil: Born Again S3, Marvel Zombies: The Winter Soldier, Avengers:
-Secret Wars). Left out on purpose: X-Men '97, which Marvel releases
-alongside the phases but not as part of them. The Phase 5 list follows Wikipedia's Phase Five
-article; Eyes of Wakanda and Marvel Zombies are not in it.
+Status (18 Dec 2026): Phases 1 to 6 done up to Avengers: Doomsday: 39 films, 22 series, 3 specials
+and the 2 seasons of I Am Groot shorts, plus 4 upcoming Phase 6 titles (Your Friendly Neighborhood
+Spider-Man S2, Daredevil: Born Again S3, Marvel Zombies: The Winter Soldier, Avengers: Secret Wars).
+Left out on purpose: X-Men '97, which Marvel releases alongside the phases but not as part of them.
+The Phase 5 list follows Wikipedia's Phase Five article; Eyes of Wakanda and Marvel Zombies are not
+in it.
 
 ## Workflow
 
@@ -25,8 +25,13 @@ article; Eyes of Wakanda and Marvel Zombies are not in it.
   for host commands must live under the repo or home, since the host can't see the sandbox's /tmp.
 - `npm run check` validates the data and syntax-checks the page's scripts; `npm run build` also
   writes `dist/` (index.html with the data, fonts, _headers). `dist/` and node_modules are
-  gitignored. The build still can't run the page, so behaviour changes remain untested in a
-  browser: tell the user.
+  gitignored. The build can't run the page. To test behaviour, copy `dist/` into `.check/`, add test
+  code inside the page script's final block (its names aren't global) that writes results into the
+  page, and screenshot it with the host's Brave (`flatpak run --filesystem=<dir> com.brave.Browser
+  --headless=new --user-data-dir=<dir>/profile --virtual-time-budget=5000 --screenshot=...`). It hangs
+  the first time it uses a new profile and never exits by itself: wait for the "bytes written" line,
+  then kill only processes using that profile path. Screenshots can miss redraws, so trust the
+  written results, and tell the user what wasn't checked by eye.
 - Edit `src/index.html` or the data, build, then republish `dist/` to the artifact with
   publish_files (the slug is in local memory): `as: index.html` from `dist/index.html`, plus
   `fonts/*.woff2` only if the fonts change (never `_headers` or the OFL files). Then commit.
@@ -143,6 +148,18 @@ compact shapes the page's code uses, inserted at the `/*@E*/null`-style markers:
   Trevor in Iron Man 3 is a twist. Eyes of Wakanda is in the Black Panther row, VisionQuest in the
   WandaVision row. Fantastic Four characters are the Earth-828 ones (no other versions on the map
   except Johnny Storm, the Void).
+- Doomsday choices (18 Dec 2026, from its Wikipedia plot and cast plus press explainers): flagged as
+  twists are Steve Rogers, Peggy Carter and their son James (Endgame's ending), Logan, Wade Wilson,
+  the other Spider-Man, the heroes held in Doom's fortress (Wanda, Hulk, Strange, Wong, Carol,
+  Monica, Peter Parker), Odin, Valeria von Doom and the Tony Stark variant ("Tony Stark, another
+  universe"). Hero names left off: Yelena ("Black Widow"), Shuri ("Black Panther"), John Walker
+  ("U.S. Agent"), Bucky and Steve. Never mention the New Avengers (Thunderbolts* twist), the likeness
+  between Doom and Tony, or that Doom is the one behind events in a note or synopsis. No Brand New
+  Day to Doomsday link (Peter's appearance is a twist) and none from The First Avenger (it would
+  point to Steve and Peggy). The Infinity Vision-only credits scene is not in the data. The year 2029
+  is inferred from a date in Endgame's 2026 re-release, not stated by Marvel. "Hank McCoy,
+  Earth-10005", "Remy LeBeau" and "Peter Parker, another universe" are kept apart from the Marvels,
+  Deadpool & Wolverine and No Way Home versions until someone confirms they are the same.
 - Phase 5 choices: Sam is "Captain America" in Brave New World (the title's own premise, so
   unavoidable). Agatha All Along has its own row, not WandaVision's, because Agatha is a WandaVision
   twist. Teen in Agatha All Along is listed as Billy Maximoff, twist-flagged. Kang, Victor Timely
@@ -219,6 +236,6 @@ compact shapes the page's code uses, inserted at the `/*@E*/null`-style markers:
 
 ## Open questions and to-do
 
-- Check all data for accuracy.
 - Possibly route character paths around boxes instead of behind them.
-- Phase 5 onwards. Possibly the Netflix/ABC shows (not decided).
+- Fill in the remaining upcoming titles as they come out (next: 13 Jan 2027).
+- Possibly the Netflix/ABC shows (not decided).

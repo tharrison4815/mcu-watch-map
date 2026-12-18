@@ -444,5 +444,5 @@ cast = [
   { name = "Soren", role = "Post-credits", twist = true },
   { name = "Roger Harrington", role = "Supporting" },
   { name = "Julius Dell", role = "Supporting" },
-  { name = "Dimitri Smerdyakov", role = "Supporting" },
+  { name = "Dimitri", role = "Supporting" },
 ]
