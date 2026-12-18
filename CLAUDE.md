@@ -99,7 +99,7 @@ compact shapes the page's code uses, inserted at the `/*@E*/null`-style markers:
   text must be our own words: use sources for facts only.
 - Id decisions from that check: Earth-838 versions in Multiverse of Madness (Reed Richards, Charles
   Xavier, Black Bolt, Christine Palmer) and the Void versions in Deadpool & Wolverine (Laura Kinney,
-  Elektra Natchios, Eric Brooks, Remy LeBeau, Johnny Storm) have their own ids; the bare
+  Elektra Natchios, Eric Brooks, Johnny Storm) have their own ids; the bare
   "Eric Brooks" is the MCU Blade (Eternals post-credits voice). Your Friendly Neighborhood
   Spider-Man's characters all take ", Friendly Neighborhood". Ironheart's "Joe McGillicuddy" stays
   under his alias, because his real identity is that show's twist. Muse in Born Again S1 is
@@ -157,9 +157,12 @@ compact shapes the page's code uses, inserted at the `/*@E*/null`-style markers:
   between Doom and Tony, or that Doom is the one behind events in a note or synopsis. No Brand New
   Day to Doomsday link (Peter's appearance is a twist) and none from The First Avenger (it would
   point to Steve and Peggy). The Infinity Vision-only credits scene is not in the data. The year 2029
-  is inferred from a date in Endgame's 2026 re-release, not stated by Marvel. "Hank McCoy,
-  Earth-10005", "Remy LeBeau" and "Peter Parker, another universe" are kept apart from the Marvels,
-  Deadpool & Wolverine and No Way Home versions until someone confirms they are the same.
+  is inferred from a date in Endgame's 2026 re-release: the user, who has seen the film, doesn't
+  think it gives one. Gambit is the same "Remy LeBeau" as in Deadpool & Wolverine (Feige, as
+  reported). "Hank McCoy, Earth-10005" and "Peter Parker, another universe" are kept apart from the
+  Marvels and No Way Home versions because nobody knows whether they are the same. Mobius is not in
+  the cast: the one on screen is one of Doom's witches in disguise, so listing him would join the
+  wrong character ("Latverian Witches" is there instead, twist-flagged).
 - Phase 5 choices: Sam is "Captain America" in Brave New World (the title's own premise, so
   unavoidable). Agatha All Along has its own row, not WandaVision's, because Agatha is a WandaVision
   twist. Teen in Agatha All Along is listed as Billy Maximoff, twist-flagged. Kang, Victor Timely

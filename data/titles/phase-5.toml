@@ -264,7 +264,7 @@ cast = [
   { name = "Laura Kinney, the Void", role = "Cameo", hero = "X-23", twist = true },
   { name = "Elektra Natchios, the Void", role = "Cameo", twist = true },
   { name = "Eric Brooks, the Void", role = "Cameo", hero = "Blade", twist = true },
-  { name = "Remy LeBeau, the Void", role = "Cameo", hero = "Gambit", twist = true },
+  { name = "Remy LeBeau", role = "Cameo", hero = "Gambit", twist = true },
   { name = "Johnny Storm, the Void", role = "Cameo", hero = "Human Torch", twist = true },
   { name = "John Allerdyce", role = "Supporting", hero = "Pyro", twist = true },
   { name = "Peter Wisdom", role = "Supporting" },
