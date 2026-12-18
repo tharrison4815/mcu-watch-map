@@ -13,8 +13,8 @@ greyed-out "Coming" boxes with no details. Your progress is saved in your browse
 ## How spoilers are handled
 
 - Titles, release dates, running times and in-story years are always visible.
-- For anything you haven't marked as seen, its story, cast, "watch first" and "what follows"
-  sections each sit behind their own reveal.
+- For anything you haven't marked as seen, its story, cast, "watch first", "safe to skip"
+  and "what follows" sections each sit behind their own reveal.
 - Links on the map only appear once you've seen the title or revealed the link.
 - Cast appearances that are a major twist stay hidden behind a second reveal, even after the cast
   list is shown. Every unseen title has that second reveal, so its presence gives nothing away.

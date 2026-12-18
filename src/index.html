@@ -90,7 +90,8 @@ h3{font:700 20px/1.2 "Barlow Condensed",sans-serif;margin:0 0 8px}
 .hide{border:0;background:none;color:var(--mute);text-decoration:underline;cursor:pointer;padding:8px 0;font-size:14px}
 .cast{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:2px 20px}
 .cast li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid var(--line)}
-.cast em{font-style:normal;color:var(--mute);font-size:14px;white-space:nowrap}
+.cast li>span{flex:1;min-width:0}
+.cast em{flex:none;font-style:normal;color:var(--mute);font-size:14px;white-space:nowrap}
 .cast em.pc{color:var(--red)}
 .links{list-style:none;margin:0 0 12px;padding:0}
 .links li{padding:8px 0;border-bottom:1px solid var(--line)}
@@ -100,6 +101,7 @@ h3{font:700 20px/1.2 "Barlow Condensed",sans-serif;margin:0 0 8px}
 .s3{color:var(--red)}.s2{color:var(--blue)}.s1{color:var(--mute)}
 .chain{margin:6px 0 0;padding-left:22px}
 .chain li{padding:3px 0}
+.skip{list-style:none;margin:6px 0 0;padding:0;columns:2 260px;column-gap:28px}.skip li{padding:3px 0;break-inside:avoid}.skip .go{font-size:17px;text-align:left}
 .side{display:grid;gap:clamp(20px,3vw,32px)}
 .rdl{list-style:none;margin:6px 0 0;padding:0}.rdl li{display:flex;align-items:center;gap:8px;padding:4px 0;border-bottom:1px solid var(--line)}.rdl li>span{flex:1;min-width:0}.rdl .go{font-size:17px}
 .trace{list-style:none;padding-left:0}
@@ -402,6 +404,15 @@ function panel(){
     fr+=hide(id,'from');
   }else fr=flap(id,'from','What leads into it');
   h+=`<div class="sec"><h3>Watch first</h3>${fr}</div>`;
+  let sk='';
+  if(open(id,'skip')){
+    const need=new Set(anc(id).map(x=>x.id)),prior=E.filter(x=>real(x)&&x.d<e.d),can=prior.filter(x=>!need.has(x.id)),max=S.sk?99:12;
+    if(!prior.length)sk='<p class="muted">Nothing on the map came out before this one.</p>';
+    else if(!can.length)sk='<p class="muted">Nothing: every title released before this one leads into it in some way.</p>';
+    else sk=`<p class="muted">Titles released before this one that you don't need to have seen first. A character from one of them may still turn up. The list follows the Paths shown checkboxes${S.anim?'':', and leaves out animated titles'}.</p><ul class="skip">${can.slice(0,max).map(x=>`<li><button class="go" data-go="${x.id}">${esc(x.t)}</button>${S.seen[x.id]?'<span class="tick">Seen</span>':''}</li>`).join('')}</ul>${can.length>12?`<button class="hide" data-sk="1">${S.sk?'Show fewer':'Show all'}</button> `:''}`;
+    sk+=hide(id,'skip');
+  }else sk=flap(id,'skip','Earlier titles you can skip');
+  h+=`<div class="sec"><h3>Safe to skip</h3>${sk}</div>`;
   const out=L.filter(l=>l.f===id);
   let fo='';
   if(!sn&&!rv(id,'into'))fo=flap(id,'into','What it leads into');
@@ -534,6 +545,7 @@ document.addEventListener('click',ev=>{
   else if(d.before){const ord=ordS(),i=ord.findIndex(e=>e.id===d.before);undo={...S.seen};ord.slice(0,Math.max(i,0)).forEach(e=>{S.seen[e.id]=1});S.ex=0}
   else if(d.mk){S.seen[d.mk]=1;S.ex=0}
   else if(d.rx){S.rx=!S.rx}
+  else if(d.sk){S.sk=!S.sk}
   else if(b.id==='seenBtn'){if(S.seen[S.sel])delete S.seen[S.sel];else S.seen[S.sel]=1;S.ex=0}
   else if(b.id==='reset'){
     if(b.dataset.arm){S={...DEF(),seen:{},sel:null,ch:null,ex:0};b.textContent='Reset';delete b.dataset.arm}

@@ -28,10 +28,11 @@ in it.
   gitignored. The build can't run the page. To test behaviour, copy `dist/` into `.check/`, add test
   code inside the page script's final block (its names aren't global) that writes results into the
   page, and screenshot it with the host's Brave (`flatpak run --filesystem=<dir> com.brave.Browser
-  --headless=new --user-data-dir=<dir>/profile --virtual-time-budget=5000 --screenshot=...`). It hangs
-  the first time it uses a new profile and never exits by itself: wait for the "bytes written" line,
-  then kill only processes using that profile path. Screenshots can miss redraws, so trust the
-  written results, and tell the user what wasn't checked by eye.
+  --headless=new --user-data-dir=<dir>/profile --virtual-time-budget=5000 --screenshot=...`). It can
+  hang on a new profile and never exits by itself: warm one profile up first, copy it for each run,
+  wait for the "bytes written" line, then kill only processes using those profile paths. To check
+  the layout, set localStorage in a script in the head, so the first draw is already in the right
+  state (screenshots miss later redraws).
 - Edit `src/index.html` or the data, build, then republish `dist/` to the artifact with
   publish_files (the slug is in local memory): `as: index.html` from `dist/index.html`, plus
   `fonts/*.woff2` only if the fonts change (never `_headers` or the OFL files). Then commit.
@@ -110,8 +111,8 @@ compact shapes the page's code uses, inserted at the `/*@E*/null`-style markers:
 ## Spoiler rules (do not weaken these)
 
 - Always visible: titles, release dates, running time, phase, in-story year.
-- For an unseen film, each panel section (Story, Characters, Watch first, What follows) has its
-  own reveal flap. Marking a film seen opens everything, except What follows links to unseen
+- For an unseen film, each panel section (Story, Characters, Watch first, Safe to skip, What
+  follows) has its own reveal flap. Marking a film seen opens everything, except What follows links to unseen
   films, which stay behind a flap.
 - A map line is drawn only if the target is seen, its "Watch first" is revealed, or the source's
   "What follows" is revealed (`linkVis`). The map must never show more than the panel does.
@@ -197,6 +198,12 @@ compact shapes the page's code uses, inserted at the `/*@E*/null`-style markers:
 - The tracer shows the first 30 known characters (`CHL`, in first-appearance order) plus the
   selected one, with the bottom rows fading out under a centred "Show all characters" button (`S.cx`). Typing in the search searches all known
   characters. The button gives no count, in line with the count-free rule.
+- "Safe to skip" (in the panel, after Watch first; reveal key `skip`): titles in scope released
+  before the selected one that aren't in its watch-first chain (`anc`), so it follows the Paths shown
+  checkboxes. Shows 12 until "Show all" (`S.sk`). It is the chain's complement, so it has a flap.
+  Links left off the map to avoid spoilers (e.g. Brand New Day to Doomsday) put titles in this list
+  too, so it always says a character from one may still turn up. Keep that line on every title: never
+  show it only where it applies.
 - "Safe to watch next" (`ready()`, right column): unseen titles in scope (`ordS`) whose whole
   watch-first chain (`anc`, the same one the panel lists, so it follows the Paths shown checkboxes)
   is seen, in the map's order. First one is tagged "Next"; it shows 6 until "Show all" (`S.rx`), and
